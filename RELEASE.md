@@ -2,6 +2,8 @@
 - Keep your choices across restarts. Each car wears its saved skin when you start an official Solo Campaign race.
 - Try the optional Orchid and ZStripe sample packs, each covering all four cars.
 
+![ReSpray in Garage Paintwork with Orchid saved for Stadium and the native Try Hard paint on display](https://raw.githubusercontent.com/ydooWoody/ReSpray/main/ReSpray-screenshot.png)
+
 **Install** `ReSpray.op` in `%USERPROFILE%\OpenplanetTurbo\Plugins` with Turbo closed. Extract only the outer sample pack into `Documents\TrackmaniaTurbo`. Keep the individual car ZIPs intact. Restart Turbo after adding or replacing ZIPs.
 
 **In Garage Paintwork**, if you see **Preview Only**, choose the unlocked yellow smiley under **Legendary Paintworks > Try Hard**, then leave and reopen Garage. This changes your native paint. You can keep the original Default if the picker already allows saving.
