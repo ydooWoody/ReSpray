@@ -1,0 +1,7 @@
+ReSpray.op binary
+*.zip binary
+src/* -text
+*.md text eol=lf
+*.yml text eol=lf
+*.txt text eol=lf
+.gitattributes text eol=lf

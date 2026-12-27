@@ -1,0 +1,29 @@
+name: Publish ReSpray 0.3.0
+on:
+  push:
+    tags: ['v0.3.0']
+permissions:
+  contents: write
+jobs:
+  release:
+    if: github.repository == 'ydooWoody/ReSpray'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - name: Verify tested plugin, sources and sample packs
+        run: |
+          sha256sum --strict -c SHA256SUMS.txt
+          unzip -q ReSpray.op -d unpacked
+          diff -r src unpacked
+          unzip -tq Orchid-0.3.0.zip
+          unzip -tq ZStripe-0.3.0.zip
+      - name: Publish the verified release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release create v0.3.0 ReSpray.op Orchid-0.3.0.zip ZStripe-0.3.0.zip \
+            --repo ydooWoody/ReSpray --verify-tag --title 'ReSpray 0.3.0' \
+            --notes-file RELEASE.md --latest

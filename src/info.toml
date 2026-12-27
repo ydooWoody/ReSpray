@@ -1,0 +1,6 @@
+[meta]
+name = "ReSpray Solo Preview"
+category = "Utilities"
+version = "0.3.0"
+[script]
+module = "ReSpraySolo"
