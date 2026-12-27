@@ -8,4 +8,4 @@
 
 Choose a car, open **Browse Skins**, click a skin and select **Apply to Solo**. The star confirms it's saved. The Garage returns to your native paint. Start a track for that car from the Solo Campaign grid to see the skin.
 
-Built for one local player, a mouse and a 16:9 display. [Setup, compatible folders and how to restore your paint](https://github.com/ydooWoody/ReSpray/blob/v0.3.0/README.md).
+Built for one local player, a mouse and a 16:9 display. [Setup, compatible folders and how to restore your paint](https://github.com/ydooWoody/ReSpray/blob/main/README.md).

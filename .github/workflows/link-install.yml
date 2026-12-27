@@ -1,0 +1,24 @@
+name: Link ReSpray 0.3.0 to current installation instructions
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/link-install.yml']
+permissions:
+  contents: write
+jobs:
+  notes:
+    if: github.repository == 'ydooWoody/ReSpray'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+          sparse-checkout: RELEASE.md
+          sparse-checkout-cone-mode: false
+      - name: Point the notes at current instructions
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          test "$(git ls-remote origin refs/tags/v0.3.0 | cut -f1)" = "5d8ec5cb13ec4b077004dfe8d7156daf3bc1004a"
+          gh release edit v0.3.0 --repo ydooWoody/ReSpray --notes-file RELEASE.md

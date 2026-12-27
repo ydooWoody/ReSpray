@@ -7,7 +7,7 @@ Choose a local car skin for each environment in **Garage Paintwork**. The saved 
 ## Install
 
 1. Close Turbo and install Openplanet for Trackmania Turbo.
-2. Download **ReSpray.op** from the release assets. Put one copy in `%USERPROFILE%\OpenplanetTurbo\Plugins`. Move any earlier copy, including `ReSpraySolo.op`, outside the Plugins folder before installing. The plugin appears as **ReSpray Solo Preview** in Openplanet.
+2. Download **ReSpray.op** from the release assets. Put one copy in `%USERPROFILE%\OpenplanetTurbo\Plugins`.
 3. Install at least one compatible car ZIP as described below, then start Turbo. **Restart after adding or replacing ZIPs.** Turbo indexes them at startup. Switch between indexed skins anytime in the Garage.
 
 ### Optional sample packs
