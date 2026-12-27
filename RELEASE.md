@@ -1,6 +1,6 @@
 - Pick a local custom skin ZIP directly in Trackmania Turbo's Garage. Choose a different look for Canyon, Valley, Stadium and Lagoon.
 - Keep your choices across restarts. Each car wears its saved skin when you start an official Solo Campaign race.
-- Download the optional Orchid and ZStripe sample packs separately. Both cover all four cars and are included with permission.
+- Try the optional Orchid and ZStripe sample packs, each covering all four cars.
 
 **Install** `ReSpray.op` in `%USERPROFILE%\OpenplanetTurbo\Plugins` with Turbo closed. Extract only the outer sample pack into `Documents\TrackmaniaTurbo`. Keep the individual car ZIPs intact. Restart Turbo after adding or replacing ZIPs.
 
